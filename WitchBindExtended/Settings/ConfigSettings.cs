@@ -32,7 +32,7 @@ namespace WitchBindExtended.Settings
             }
             else
             {
-                multiplier = config.Bind("Modifier", "Multiplier", defaultValue, "How much to enlarge Witch Crest's tentacles");
+                multiplier = config.Bind("Modifier", "NAME", defaultValue, "DESC");
             }
 
             name = new LocalisedString($"Mods.{WitchBindExtended.Id}", "LN_NAME");
@@ -45,7 +45,7 @@ namespace WitchBindExtended.Settings
             }
             else
             {
-                longclawMultiplier = config.Bind("Modifier", "Longclaw Multiplier", defaultValue, "How much to enlarge Witch Crest's tentacles with Longclaw equipped");
+                longclawMultiplier = config.Bind("Modifier", "LN_NAME", defaultValue, "LN_DESC");
             }
         }
     }
